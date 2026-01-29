@@ -1,0 +1,16 @@
+amount,oldbalanceOrg,newbalanceOrig,oldbalanceDest,newbalanceDest,transaction_type,isFraud
+9839,170136,160296,0,0,transfer,1
+1864,21249,19385,0,0,payment,0
+181,181,0,21182,21363,cash_out,0
+181,181,0,21182,21363,transfer,1
+142,181,39,0,0,payment,0
+16403,10127,0,11898,28301,cash_out,1
+3312,31033,27721,0,0,payment,0
+4086,34634,30548,0,0,payment,0
+9000,9000,0,0,9000,transfer,1
+250,2500,2250,0,0,payment,0
+7200,7200,0,0,7200,transfer,1
+1200,1200,0,0,0,payment,0
+5000,5000,0,20000,25000,cash_out,1
+300,3000,2700,0,0,payment,0
+8500,8500,0,0,8500,transfer,1
